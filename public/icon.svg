@@ -1,0 +1,63 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg-grad" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#2D1D58" />
+      <stop offset="55%" stop-color="#131636" />
+      <stop offset="100%" stop-color="#080B20" />
+    </radialGradient>
+    <radialGradient id="planet-grad" cx="34%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF5FF" />
+      <stop offset="32%" stop-color="#F4A8CF" />
+      <stop offset="72%" stop-color="#8B68CF" />
+      <stop offset="100%" stop-color="#33245D" />
+    </radialGradient>
+    <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD59A" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#FFD59A" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F4A8CF" stop-opacity="0.25" />
+    </linearGradient>
+    <radialGradient id="aura-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4A8CF" stop-opacity="0.48" />
+      <stop offset="65%" stop-color="#C4A6FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#080B20" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="180" height="180" rx="40" fill="url(#bg-grad)" />
+  <circle cx="90" cy="92" r="68" fill="url(#aura-grad)" />
+
+  <!-- little stars -->
+  <circle cx="36" cy="44" r="3" fill="#FFD59A" opacity="0.95" />
+  <circle cx="144" cy="40" r="2.5" fill="#FFF5FF" opacity="0.85" />
+  <circle cx="42" cy="136" r="2.2" fill="#C4A6FF" opacity="0.85" />
+  <circle cx="142" cy="132" r="2.8" fill="#F4A8CF" opacity="0.9" />
+
+  <!-- back ring arc -->
+  <ellipse
+    cx="90"
+    cy="92"
+    rx="64"
+    ry="20"
+    transform="rotate(-22 90 92)"
+    stroke="url(#ring-grad)"
+    stroke-width="4.5"
+    opacity="0.55"
+  />
+
+  <!-- planet body -->
+  <circle cx="90" cy="92" r="38" fill="url(#planet-grad)" />
+
+  <!-- front ring arc -->
+  <path
+    d="M 28 117 C 52 128 114 103 152 67"
+    stroke="url(#ring-grad)"
+    stroke-width="5.5"
+    stroke-linecap="round"
+  />
+
+  <!-- tiny starlight sparkle -->
+  <path
+    d="M 134 46 L 136.5 53.5 L 144 56 L 136.5 58.5 L 134 66 L 131.5 58.5 L 124 56 L 131.5 53.5 Z"
+    fill="#FFD59A"
+  />
+</svg>
